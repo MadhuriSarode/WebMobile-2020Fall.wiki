@@ -80,5 +80,5 @@ The issue is assigned to self and marked as documentation issue.
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/Documentation/NewIssue/Screen%20Shot%202020-08-27%20at%2011.13.00%20PM.png)
 
 ### 10.Sync both local repositories with the source and documentation folders with the remote repository
-
+The fetch origin command fetches the changes made remotely to the local repository
 
