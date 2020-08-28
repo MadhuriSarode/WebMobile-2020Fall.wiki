@@ -1,28 +1,34 @@
-Student ID : 16294879
+**Student ID : 16294879**
 
-Purpose : Learn about Github repository and its various features such as branch, fork, issues, commit etc.
+**Purpose** : Learn about Github repository and its various features such as branch, fork, issues, commit etc.
 
-Plan : Installation of WebStorm, configure github project newly created on the local machine.
+**Plan** : Installation of WebStorm, configure github project newly created on the local machine.
 
-Programming elements : GitHub and WebStorm
+**Programming elements** : GitHub and WebStorm
 
-What is a Repository?
+***
+
+## What is a Repository?
 A repository is a central file storage location. It is used by version control systems to store multiple versions of files. While a repository can be configured on a local machine for a single user, it is often stored on a server, which can be accessed by multiple users.
 
 GitHub is a Git repository hosting service, but it adds many of its own features. While Git is a command line tool, GitHub provides a Web-based graphical interface. It also provides access control and several collaboration features, such as a wikis and basic task management tools for every project.
 
 The main purpose of GitHub.com is to facilitate the version control and issue tracking aspects of software development. Labels, milestones, responsibility assignment, and a search engine are available for issue tracking. For version control, Git (and by extension GitHub.com) allows pull requests to propose changes to the source code. Users with the ability to review the proposed changes can see a diff of the requested changes and approve them. In Git terminology, this action is called "committing" and one instance of it is a "commit". A history of all commits are kept and can be viewed at a later time.
 
-WebStorm
+## WebStorm
 WebStorm is a powerful IDE for modern JavaScript development. WebStorm provides full support for JavaScript, TypeScript, HTML, CSS as well as for frameworks such as React, Angular, and Vue.js right out of the box, no additional plugins are required.
 
-ICP Challenge
-1.Show that you have WebStorm installed on your machine
+***
+
+## ICP Challenge
+**1. Show that you have WebStorm installed on your machine**
 
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/Documentation/Screen%20Shot%202020-08-27%20at%209.31.52%20PM.png)
-![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/Documentation/Screen%20Shot%202020-08-27%20at%209.40.50%20PM.png)
-![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/Documentation/Screen%20Shot%202020-08-27%20at%209.43.29%20PM.png)
-![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/Documentation/Screen%20Shot%202020-08-27%20at%209.47.54%20PM.png)
-![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/Documentation/Screen%20Shot%202020-08-27%20at%209.56.30%20PM.png)
 
+**2. Create a GitHubaccount. Create a repository in remote GitHub. Clone it to the local machine. Create 2 (Source and Documentation) directories in local GitHub  **
 
+![Created a new repository WebMobile-2020Fall](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/Documentation/Screen%20Shot%202020-08-27%20at%209.40.50%20PM.png)
+
+![Cloned the created repository to local machine](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/Documentation/Screen%20Shot%202020-08-27%20at%209.43.29%20PM.png)
+
+![Created Documentation and Source directory](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/Documentation/Screen%20Shot%202020-08-27%20at%209.47.54%20PM.png)
