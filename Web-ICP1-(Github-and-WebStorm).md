@@ -19,7 +19,10 @@ WebStorm is a powerful IDE for modern JavaScript development. WebStorm provides 
 ICP Challenge
 1.Show that you have WebStorm installed on your machine
 
-
-[h](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/Documentation/Screen%20Shot%202020-08-27%20at%209.47.54%20PM.png)
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/Documentation/Screen%20Shot%202020-08-27%20at%209.31.52%20PM.png)
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/Documentation/Screen%20Shot%202020-08-27%20at%209.40.50%20PM.png)
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/Documentation/Screen%20Shot%202020-08-27%20at%209.43.29%20PM.png)
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/Documentation/Screen%20Shot%202020-08-27%20at%209.47.54%20PM.png)
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/Documentation/Screen%20Shot%202020-08-27%20at%209.56.30%20PM.png)
 
 
