@@ -72,7 +72,12 @@ _A fork is a copy of a repository. Forking a repository allows you to freely exp
 **We can see that the changes made in the readme file of new branch has been updated in master branch. The readme file has changes that highlighted are merged.**
 
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/Documentation/PullRequest/Screen%20Shot%202020-08-27%20at%2010.57.27%20PM.png)
-### 9.Create an issue and describe your pull request 
+### 9.Creating an issue and describe your pull request 
+The issue is assigned to self and marked as documentation issue.
+
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/Documentation/NewIssue/Screen%20Shot%202020-08-27%20at%2011.10.17%20PM.png)
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/Documentation/NewIssue/Screen%20Shot%202020-08-27%20at%2011.12.33%20PM.png)
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/Documentation/NewIssue/Screen%20Shot%202020-08-27%20at%2011.13.00%20PM.png)
 
 ### 10.Sync both local repositories with the source and documentation folders with the remote repository
 
