@@ -30,6 +30,11 @@ Viewing the html output on browser
 
 
 ###  2. In my GitHubaccount, a repository has been created named WebMobile-2020Fall in remote GitHub. It has been Cloned to the local machine with same directory name. Two directories have been Created 2 (Source and Documentation) in local GitHub and pushed to Github.
+### 3.Take screenshots of a repository creation and put them in the documentation folder in the local repository and sync it to the remote repository 
+### 4.Create an HTML document named "index.html" and place it in the source folder
+### 5.Write about your repository in README.MD file
+### 6.Create a wiki page for your first ICP(Web_ICP1) and explain what you did in your first ICP 
+
 
 ![Created a new repository WebMobile-2020Fall](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/Documentation/Screen%20Shot%202020-08-27%20at%209.40.50%20PM.png)
 
@@ -40,3 +45,17 @@ Viewing the html output on browser
 
 We see in the below image that 2 directories has been created and also the link for wiki page also is available under ICP1 tag.
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/Documentation/Screen%20Shot%202020-08-27%20at%2010.30.41%20PM.png)
+
+
+
+### 7.Fork any existing repository 
+
+A fork is a copy of a repository. Forking a repository allows you to freely experiment with changes without affecting the original project. Most commonly, forks are used to either propose changes to someone else's project or to use someone else's project as a starting point for your own idea.
+
+### 8.Create a branch for your repo and make a pull request
+
+### 9.Create an issue and describe your pull request 
+
+### 10.Sync both local repositories with the source and documentation folders with the remote repository
+
+
