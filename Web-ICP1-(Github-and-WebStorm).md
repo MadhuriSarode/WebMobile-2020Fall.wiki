@@ -32,3 +32,7 @@ WebStorm is a powerful IDE for modern JavaScript development. WebStorm provides 
 ![Cloned the created repository to local machine](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/Documentation/Screen%20Shot%202020-08-27%20at%209.43.29%20PM.png)
 
 ![Created Documentation and Source directory](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/Documentation/Screen%20Shot%202020-08-27%20at%209.47.54%20PM.png)
+
+
+We see in the below image that 2 directories has been created and also the link for wiki page also is available under ICP1 tag.
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/Documentation/Screen%20Shot%202020-08-27%20at%2010.30.41%20PM.png)
