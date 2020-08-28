@@ -50,10 +50,28 @@ We see in the below image that 2 directories has been created and also the link 
 
 ### 7.Fork any existing repository 
 
-A fork is a copy of a repository. Forking a repository allows you to freely experiment with changes without affecting the original project. Most commonly, forks are used to either propose changes to someone else's project or to use someone else's project as a starting point for your own idea.
+_A fork is a copy of a repository. Forking a repository allows you to freely experiment with changes without affecting the original project. Most commonly, forks are used to either propose changes to someone else's project or to use someone else's project as a starting point for your own idea._
+
+**The repository  https://github.com/angular/angular has been forked into local repository**
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/Documentation/PullRequest/Screen%20Shot%202020-08-27%20at%2010.51.21%20PM.png)
+
+
+
+
 
 ### 8.Create a branch for your repo and make a pull request
+**A new branch named `newBranchICP1` is created.Some A new line has been added in the readme file of this new branch**
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/Documentation/PullRequest/Screen%20Shot%202020-08-27%20at%2010.54.14%20PM.png)
 
+
+**We perform a pull request, compared with master branch.**
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/Documentation/PullRequest/Screen%20Shot%202020-08-27%20at%2010.56.51%20PM.png)
+
+
+
+**We can see that the changes made in the readme file of new branch has been updated in master branch. The readme file has changes that highlighted are merged.**
+
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/Documentation/PullRequest/Screen%20Shot%202020-08-27%20at%2010.57.27%20PM.png)
 ### 9.Create an issue and describe your pull request 
 
 ### 10.Sync both local repositories with the source and documentation folders with the remote repository
