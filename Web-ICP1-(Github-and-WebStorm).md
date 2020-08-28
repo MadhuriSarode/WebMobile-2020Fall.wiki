@@ -25,7 +25,7 @@ WebStorm is a powerful IDE for modern JavaScript development. WebStorm provides 
 
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/Documentation/Screen%20Shot%202020-08-27%20at%209.31.52%20PM.png)
 
-**2. Create a GitHubaccount. Create a repository in remote GitHub. Clone it to the local machine. Create 2 (Source and Documentation) directories in local GitHub  **
+###  2. In my GitHubaccount, a repository has been created named WebMobile-2020Fall in remote GitHub. It has been Cloned to the local machine with same directory name. Two directories have been Created 2 (Source and Documentation) in local GitHub and pushed to Github.
 
 ![Created a new repository WebMobile-2020Fall](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/Documentation/Screen%20Shot%202020-08-27%20at%209.40.50%20PM.png)
 
