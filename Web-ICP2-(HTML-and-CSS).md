@@ -11,11 +11,11 @@ Student ID : 16294879
 ***
 ## _**HTML Introduction**_
 
-HTML stands for Hypertext Markup Language. It allows the user to create and structure sections, paragraphs, headings, links, and blockquotes for web pages and applications.HTML was invented by Tim Berners-Lee, a physicist at the CERN research institute in Switzerland. Hypertext means a text that contains references (links) to other texts that viewers can access immediately.
+HTML stands for Hypertext Markup Language. It allows the user to create and structure sections, paragraphs, headings, links, and blockquotes for web pages and applications. HTML was invented by Tim Berners-Lee, a physicist at the CERN research institute in Switzerland. Hypertext means a text that contains references (links) to other texts that viewers can access immediately.
 
 ## _**CSS Introduction**_
 
-**What is it? **: CSS (Cascading Style Sheets) is used to style and lay out web pages — for example, to alter the font, color, size, and spacing of your content, split it into multiple columns, or add animations and other decorative features.
+**What is it?** : CSS (Cascading Style Sheets) is used to style and lay out web pages — for example, to alter the font, color, size, and spacing of your content, split it into multiple columns, or add animations and other decorative features.
 
 **Application** : We apply CSS to HTML documents.
 
@@ -25,4 +25,27 @@ HTML stands for Hypertext Markup Language. It allows the user to create and stru
 
 # HTML Task
 
-1. Created an HTML document index.html, in it we add many elements which 
+1. Created an HTML document index.html, in it we add many elements which a web page consists of commonly.
+2. We create paragraphs and headings 
+
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%201.png)
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%202.png)
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%203.png)
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%204.png)
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%205.png)
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%206.png)
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%207.png)
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%208.png)
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%209.png)
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%2010.png)
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%2011.png)
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%2012.png)
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%2013.png)
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%2014.png)
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%2015.png)
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%2016.png)
+
+
+
+
+
