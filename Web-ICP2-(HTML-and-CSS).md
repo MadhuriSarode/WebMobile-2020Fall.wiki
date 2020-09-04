@@ -23,7 +23,7 @@ HTML stands for Hypertext Markup Language. It allows the user to create and stru
 
 **Working** : When a browser displays a document, it loads the HTML converting it into DOM, browser then fetches most of the resources that are linked to by the HTML document, such as embedded images and videos and linked CSS and parse them, creating display.
 
-# HTML Task
+## Challenge 1 :  HTML Task
 
 1. ### Created an HTML document index.html, in it we add many elements which a web page consists of commonly.
 2. ### We create paragraphs and headings. 
@@ -73,15 +73,16 @@ A Video element allows you to add media to your event page by pasting the HTML e
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%208.png)
 
 
+***
+## Challenge 2 : CSS Task
+1. The source code for google page is downloaded into IDE and web page is visualized.
+The notification bar and image has been added at the top right corner of the page, this is by adding the image's address as href for the element and adding that each element in the division of the head which holds other elements. The order in which the elements added is important since it appears on the web page in the same order
 
 
+We see below that the 6 recently used sites addresses along with their logos have been listed, and also if the logo's links are clicked,
+it will be opened in a new tab, so the** link are active too.**
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge2/Documentation/File%202.png)
 
-
-
-
-
-
-
-
-
+We see the result below with notification bell icon , my profile picture and recently used sites.
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge2/Documentation/File%203.png)
 
