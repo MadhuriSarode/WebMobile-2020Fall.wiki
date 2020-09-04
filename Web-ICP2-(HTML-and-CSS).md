@@ -37,7 +37,8 @@ We see the heading Web programming in red color and paragraph lines all over the
 3.  ### Unordered list : Here we see an unordered list with 4 items. The list is numbered in roman using style syntax.
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%202.png)
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%2011.png)
-4. ### Ordered list : here we see an ordered list with 4 items, the main difference between an ordered list and an unordered list is that with an ordered list, the order in which items are presented is important. Because the order matters, instead of using a dot as the default list item marker, an ordered list uses numbers.
+4. ** Ordered list **: here we see an ordered list with 4 items, the main difference between an ordered list and an unordered list is that with an ordered list, the order in which items are presented is important. Because the order matters, instead of using a dot as the default list item marker, an ordered list uses numbers.
+We also added the ordered list link which takes you to a new page using span element.
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%203.png)
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%2012.png)
 
@@ -64,7 +65,7 @@ The <video> tag is used to embed video content in a document, such as a movie cl
 An inline frame is used to embed another document within the current HTML document.
 A Video element allows you to add media to your event page by pasting the HTML embed code or a YouTube or Vimeo URL link. An iframe element, short for inline frame, is an HTML element that allows an external webpage to be embedded in an HTML document.
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%206.png)
-
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%2015.png)
 8.### Video played using iframe 
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%207.png)
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%2016.png)
@@ -77,7 +78,7 @@ A Video element allows you to add media to your event page by pasting the HTML e
 
 
 
-![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%2015.png)
+
 
 
 
