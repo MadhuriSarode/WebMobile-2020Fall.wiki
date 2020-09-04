@@ -26,16 +26,18 @@ HTML stands for Hypertext Markup Language. It allows the user to create and stru
 # HTML Task
 
 1. ### Created an HTML document index.html, in it we add many elements which a web page consists of commonly.
-2. ### We create paragraphs and headings. The <p> tag in HTML defines a paragraph.HTML defines six levels of headings. A heading element implies all the font changes, paragraph breaks before and after, and any white space necessary to render the heading.
+2. ### We create paragraphs and headings. 
+
+The p tag in HTML defines a paragraph.HTML defines six levels of headings. A heading element implies all the font changes, paragraph breaks before and after, and any white space necessary to render the heading.
 
 We see the heading Web programming in red color and paragraph lines all over the document.
 
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%201.png)
 
-3.### Unordered list : Here we see an unordered list with 4 items. The list is numbered in roman using style syntax.
+3.  ### Unordered list : Here we see an unordered list with 4 items. The list is numbered in roman using style syntax.
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%202.png)
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%2011.png)
-4.### Ordered list : here we see an ordered list with 4 items, the main difference between an ordered list and an unordered list is that with an ordered list, the order in which items are presented is important. Because the order matters, instead of using a dot as the default list item marker, an ordered list uses numbers.
+4. ### Ordered list : here we see an ordered list with 4 items, the main difference between an ordered list and an unordered list is that with an ordered list, the order in which items are presented is important. Because the order matters, instead of using a dot as the default list item marker, an ordered list uses numbers.
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%203.png)
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%2012.png)
 
@@ -44,20 +46,25 @@ _Here we see span element for color font style italics strong etc._
 
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%204.png)
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%2013.png)
-6.### Inline and block elements
+6. ### Inline and block elements
 
 The following shows span which is an inline element its background has been colored to display both the beginning and end of the inline element's influence.
 The following shows paragraph which is a block-level element its background has been colored to display both the beginning and end of the block-level element's influence.
 
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%205.png)
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%2014.png)
-7.### Video played using video tag
+
+7. ### Clickable image link
+On the HTMl page we have a link which displays an image.
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%2010.png)
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%209.png)
+8.### Video played using video tag
 
 The <video> tag is used to embed video content in a document, such as a movie clip or other video streams. We see here a video embedded from w3 schools. we can also add many options such as auto play etc if needed.
 An inline frame is used to embed another document within the current HTML document.
 A Video element allows you to add media to your event page by pasting the HTML embed code or a YouTube or Vimeo URL link. An iframe element, short for inline frame, is an HTML element that allows an external webpage to be embedded in an HTML document.
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%206.png)
-![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%209.png)
+
 8.### Video played using iframe 
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%207.png)
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%2016.png)
@@ -65,7 +72,7 @@ A Video element allows you to add media to your event page by pasting the HTML e
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%208.png)
 
 
-![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge1/Documentation/File%2010.png)
+
 
 
 
