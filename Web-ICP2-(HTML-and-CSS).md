@@ -78,11 +78,19 @@ A Video element allows you to add media to your event page by pasting the HTML e
 1. The source code for google page is downloaded into IDE and web page is visualized.
 The notification bar and image has been added at the top right corner of the page, this is by adding the image's address as href for the element and adding that each element in the division of the head which holds other elements. The order in which the elements added is important since it appears on the web page in the same order
 
-
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge2/Documentation/File%201.png)
 We see below that the 6 recently used sites addresses along with their logos have been listed, and also if the logo's links are clicked,
 it will be opened in a new tab, so the** link are active too.**
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge2/Documentation/File%202.png)
 
 We see the result below with notification bell icon , my profile picture and recently used sites.
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge2/Documentation/File%203.png)
+
+***
+## Challenge 3 : Cube shaped colored grid
+
+We create a container where we specify the grid sizes style and number. For each grid, using span element, we define the color. Because of the division of the container, each 3 grids stay in one row and we have 3 of those type.
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge3/Documentation/File%2017.png)
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge3/Documentation/File%2018.png)
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP2/Challenge3/Documentation/File%2019.png)
 
