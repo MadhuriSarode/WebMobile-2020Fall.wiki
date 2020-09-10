@@ -37,8 +37,8 @@ A few major changes have been made such as removal of jquery from Bootstrap 4 ve
 
 `The source code for the following task is available [SourceCode](https://github.com/MadhuriSarode/WebMobile-2020Fall/tree/master/ICP3/Rock_Paper_Scissors) `
 
-Below image shows the html code for the web page of the game. The stylesheet index.css has been applied and referenced in the html document.
-We see that many pictures(png and jpeg) have been used with various animation styles. Also flexbox container is used for scoreboard. The scipt rps.js has been loaded at the end of the html.
+**Below image shows the html code for the web page of the game. The stylesheet index.css has been applied and referenced in the html document.**
+**We see that many pictures(png and jpeg) have been used with various animation styles. The scipt rps.js has been loaded at the end of the html.**
 ### Functionality : 
 **There are 3 choices offered to user, as the user clicks a button, an event listener from the script is called.**
 **The score board display holds the score for both the user and the computer.**
@@ -48,14 +48,21 @@ We see that many pictures(png and jpeg) have been used with various animation st
 **We see below the javascript main function which calculates the game results.**
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP3/Rock_Paper_Scissors/Documentation/Screenshots/ICP3_RPS2.png)
 
-We see below the random choice generator between the 3 choices which is the player computer in the game.
-We see that a Math.random function generates a random number between 0 and 1 and when it is multiplied by 3. The math.floor function round a number downward to its nearest integer. Hence we get the output 0 or 1 or 2 using which we pick rock or paper or scissors from array of choices.
+**We see below the random choice generator between the 3 choices which is the player computer in the game.**
+**We see that a Math.random function generates a random number between 0 and 1 and when it is multiplied by 3. The math.floor function round a number downward to its nearest integer. Hence we get the output 0 or 1 or 2 using which we pick rock or paper or scissors from array of choices.**
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP3/Rock_Paper_Scissors/Documentation/Screenshots/ICP3_RPS7.png)
 
-We have a switch case here which decides the result of the game. It check according to the rules of the game the pair of inputs from computer and user and outputs the result to its section triggering the function for score keeping and  animation for win lose or draw of user. 
+**We have a switch case here which decides the result of the game. It check according to the rules of the game the pair of inputs from computer and user and outputs the result to its section triggering the function for score keeping and  animation for win lose or draw of user. **
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP3/Rock_Paper_Scissors/Documentation/Screenshots/ICP3_RPS8.png)
 
 
+### Styling
+**We see few of the CSS styles applied to the web page. Flexbox container is used for scoreboard for adding the user's and computer's score side by side and also for responsiveness.**
+
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP3/Rock_Paper_Scissors/Documentation/Screenshots/ICP3_RPS9.png)
+
+**We see the animation the title rock-paper-scissor of the UI page perform as CSS below.**
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP3/Rock_Paper_Scissors/Documentation/Screenshots/ICP3_RPS10.png)
 
 **Below is the final UI page for the game. It is responsive too when screen size changes.We can see the scoreboard, logo, welcome message, buttons for rock , paper and scissors choices from user. The score board has the logos for user and computer for better perception of the UI.**
 
