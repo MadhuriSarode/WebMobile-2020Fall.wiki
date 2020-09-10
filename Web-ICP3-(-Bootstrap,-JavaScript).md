@@ -84,6 +84,50 @@ A few major changes have been made such as removal of jquery from Bootstrap 4 ve
 
 # ICP Challenge 2 : RWD Task
 
+**We create a responsive web page which should be working and adjusts itself on various screen sizes.**
+
+**The source code for the below task is here, [ResponsiveWebDesign](https://github.com/MadhuriSarode/WebMobile-2020Fall/tree/master/ICP3/RWD/Source/RWD%20Task)**
+
+`_**Row 1 : image + title**_`
+
+**The following image shows the usage of container-fluid class. We see that, the first div uses only 2 columns out of 12( as available to the bootstrap row) and in that an image of specific size is displayed.**
+**The next 10 columns( filled in by auto-layout filling), two headings, name and description is printed below each other.**
+**We see that both the image and title are on the same row next to each other, which is a bootstrap functionality. Also, the font family lato has been used for the text.**
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP3/RWD/Documentation/Screenshots/ICP3_RWD1.png)
+`_**Row2 : "for reference only" & 2 boxes + one image**_`
+
+**In the below image we have html for displaying for reference only and 2 boxes o left hand side. We use this second row's first 2 columns to display the text for reference only, 2 boxes and their color codes. Since the columns are only 2, the text is wrapped adjusted and visible vertically.**
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP3/RWD/Documentation/Screenshots/ICP3_RWD2.png)
+The next 10 columns is for the big image that is displayed.
+
+The following is the code which displays color and style for the 2 boxes.
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP3/RWD/Documentation/Screenshots/ICP3_RWD11.png)
+
+`_**Row3 : 3 images**_`
+
+**We see that for the third row, we are displaying 3 images and hence dividing the 12 columns into 4,4 and 4 for each. Thumbnail class is used for styling and each image carries a caption which is active and opens a link when clicked in a new window.**
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP3/RWD/Documentation/Screenshots/ICP3_RWD3.png)
+
+The final UI for the task is as follows. Same as the mock page.
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP3/RWD/Documentation/Screenshots/ICP3_RWD4.png)
+
+`_**Screensize changed to check responsiveness**_`
+
+Responsiveness is shown in the row 2 where the boxes, their hexadecimal values and the text "for reference only" line up below each other.
+Also the 3 images in row3 line up below each other
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP3/RWD/Documentation/Screenshots/ICP3_RWD5.png)
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP3/RWD/Documentation/Screenshots/ICP3_RWD6.png)
+
+Screensize decreased further will make the image in row2 to line up below colored boxes. This shows the power of bootstrap.
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP3/RWD/Documentation/Screenshots/ICP3_RWD7.png)
+The active link which opens when APPIFY, the caption of first image is clicked.
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP3/RWD/Documentation/Screenshots/ICP3_RWD8.png)
+The active link which opens when Sunflower, the caption of second image is clicked.
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP3/RWD/Documentation/Screenshots/ICP3_RWD9.png)
+The active link which opens when BOKEH, the caption of third image is clicked.
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP3/RWD/Documentation/Screenshots/ICP3_RWD10.png)
+
+
 
 
 
