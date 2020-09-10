@@ -35,6 +35,8 @@ A few major changes have been made such as removal of jquery from Bootstrap 4 ve
 ***
 # ICP Challenge 1 : Rock Paper Scissors
 
+`The source code for the following task is available [SourceCode](https://github.com/MadhuriSarode/WebMobile-2020Fall/tree/master/ICP3/Rock_Paper_Scissors) `
+
 Below image shows the html code for the web page of the game. The stylesheet index.css has been applied and referenced in the html document.
 We see that many pictures(png and jpeg) have been used with various animation styles. Also flexbox container is used for scoreboard. The scipt rps.js has been loaded at the end of the html.
 ### Functionality : 
