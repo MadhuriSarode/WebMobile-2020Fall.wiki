@@ -35,6 +35,30 @@ A few major changes have been made such as removal of jquery from Bootstrap 4 ve
 ***
 # ICP Challenge 1 : Rock Paper Scissors
 
+Below image shows the html code for the web page of the game. The stylesheet index.css has been applied and referenced in the html document.
+We see that many pictures(png and jpeg) have been used with various animation styles. Also flexbox container is used for scoreboard. The scipt rps.js has been loaded at the end of the html.
+### Functionality : 
+There are 3 choices offered to user, as the user clicks a button, an event listener from the script is called.
+The score board display holds the score for both the user and the computer.
+There is a result division which holds a message at start and then updates it according to the game results between computer and user.
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP3/Rock_Paper_Scissors/Documentation/Screenshots/ICP3_RPS1.png)
+
+We see below the javascript main function which calculates the game results.
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP3/Rock_Paper_Scissors/Documentation/Screenshots/ICP3_RPS2.png)
+Below is the final UI page for the game. It is responsive too when screen size changes.We can see the scoreboard, logo, welcome message, buttons for rock , paper and scissors choices from user. The score board has the logos for user and computer for better perception of the UI.
+
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP3/Rock_Paper_Scissors/Documentation/Screenshots/ICP3_RPS3.png)
+### Game won by user:
+We see below that the user wins the first game and his score is incremented. There is also a smiley face showing the win.
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP3/Rock_Paper_Scissors/Documentation/Screenshots/ICP3_RPS4.png)
+### Game is draw:
+We see that in the below game there is a tie between the user and computer. Hence no score changes are made.
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP3/Rock_Paper_Scissors/Documentation/Screenshots/ICP3_RPS5.png)
+### Game lost by the user:
+We see in the below image that the user loses to the computer which gains a point.
+
+
+
 
 ***
 
