@@ -32,6 +32,22 @@ Bootstrap 5 Alpha was officially released on 16 Jun 2020.
 A few major changes have been made such as removal of jquery from Bootstrap 4 version.
 
 
+# JavaScript
+
+* Most well-known as the scripting language for Web pages.
+* JavaScript is a prototype-based, multi-paradigm, single-threaded, dynamic language, supporting object-oriented, imperative, and declarative (e.g. functional programming) styles.
+* **Features like:**
+         1. animated graphics
+         2. photo slideshows
+         3. autocomplete text suggestions
+         5. interactive forms
+* **Used for**
+         1. Adding interactivity to websites
+         2. Developing mobile applications
+         3. Creating web browser based games
+         4. Back end web development
+
+
 ***
 # ICP Challenge 1 : Rock Paper Scissors
 
@@ -52,7 +68,7 @@ A few major changes have been made such as removal of jquery from Bootstrap 4 ve
 **We see that a Math.random function generates a random number between 0 and 1 and when it is multiplied by 3. The math.floor function round a number downward to its nearest integer. Hence we get the output 0 or 1 or 2 using which we pick rock or paper or scissors from array of choices.**
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP3/Rock_Paper_Scissors/Documentation/Screenshots/ICP3_RPS7.png)
 
-**We have a switch case here which decides the result of the game. It check according to the rules of the game the pair of inputs from computer and user and outputs the result to its section triggering the function for score keeping and  animation for win lose or draw of user. **
+**We have a switch case here which decides the result of the game. It check according to the rules of the game the pair of inputs from computer and user and outputs the result to its section triggering the function for score keeping and  animation for win lose or draw of user.**
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP3/Rock_Paper_Scissors/Documentation/Screenshots/ICP3_RPS8.png)
 
 
@@ -88,43 +104,43 @@ A few major changes have been made such as removal of jquery from Bootstrap 4 ve
 
 **The source code for the below task is here, [ResponsiveWebDesign](https://github.com/MadhuriSarode/WebMobile-2020Fall/tree/master/ICP3/RWD/Source/RWD%20Task)**
 
-`_**Row 1 : image + title**_`
+**`Row 1 : image + title`**
 
 **The following image shows the usage of container-fluid class. We see that, the first div uses only 2 columns out of 12( as available to the bootstrap row) and in that an image of specific size is displayed.**
 **The next 10 columns( filled in by auto-layout filling), two headings, name and description is printed below each other.**
 **We see that both the image and title are on the same row next to each other, which is a bootstrap functionality. Also, the font family lato has been used for the text.**
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP3/RWD/Documentation/Screenshots/ICP3_RWD1.png)
-`_**Row2 : "for reference only" & 2 boxes + one image**_`
+**`Row2 : "for reference only" & 2 boxes + one image`**
 
-**In the below image we have html for displaying for reference only and 2 boxes o left hand side. We use this second row's first 2 columns to display the text for reference only, 2 boxes and their color codes. Since the columns are only 2, the text is wrapped adjusted and visible vertically.**
+**In the below image we have html for displaying for reference only and 2 boxes on left hand side. We use this second row's first 2 columns to display the text "for reference only", 2 boxes and their color codes. Since the columns are only 2, the text is wrapped adjusted and visible vertically.**
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP3/RWD/Documentation/Screenshots/ICP3_RWD2.png)
-The next 10 columns is for the big image that is displayed.
+**The next 10 columns is for the big image that is displayed.**
 
-The following is the code which displays color and style for the 2 boxes.
+**The following is the code which displays color and style for the 2 boxes.**
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP3/RWD/Documentation/Screenshots/ICP3_RWD11.png)
 
-`_**Row3 : 3 images**_`
+**`Row3 : 3 images`**
 
 **We see that for the third row, we are displaying 3 images and hence dividing the 12 columns into 4,4 and 4 for each. Thumbnail class is used for styling and each image carries a caption which is active and opens a link when clicked in a new window.**
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP3/RWD/Documentation/Screenshots/ICP3_RWD3.png)
 
-The final UI for the task is as follows. Same as the mock page.
+**The final UI for the task is as follows. Same as the mock page.**
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP3/RWD/Documentation/Screenshots/ICP3_RWD4.png)
 
-`_**Screensize changed to check responsiveness**_`
+_`Screensize changed to check responsiveness`_
 
-Responsiveness is shown in the row 2 where the boxes, their hexadecimal values and the text "for reference only" line up below each other.
-Also the 3 images in row3 line up below each other
+**Responsiveness is shown in the row 2 where the boxes, their hexadecimal values and the text "for reference only" line up below each other.**
+**Also the 3 images in row3 line up below each other.**
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP3/RWD/Documentation/Screenshots/ICP3_RWD5.png)
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP3/RWD/Documentation/Screenshots/ICP3_RWD6.png)
 
-Screensize decreased further will make the image in row2 to line up below colored boxes. This shows the power of bootstrap.
+**Screensize decreased further will make the image in row2 to line up below colored boxes. This shows the power of bootstrap.**
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP3/RWD/Documentation/Screenshots/ICP3_RWD7.png)
-The active link which opens when APPIFY, the caption of first image is clicked.
+**The active link which opens when APPIFY, the caption of first image is clicked.**
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP3/RWD/Documentation/Screenshots/ICP3_RWD8.png)
-The active link which opens when Sunflower, the caption of second image is clicked.
+**The active link which opens when Sunflower, the caption of second image is clicked.**
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP3/RWD/Documentation/Screenshots/ICP3_RWD9.png)
-The active link which opens when BOKEH, the caption of third image is clicked.
+**The active link which opens when BOKEH, the caption of third image is clicked.**
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP3/RWD/Documentation/Screenshots/ICP3_RWD10.png)
 
 
