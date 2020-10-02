@@ -16,7 +16,7 @@
 
 ***
 
-Task : Show nearby restaurants and recipes for the food item input
+# Task : Show nearby restaurants and recipes for the food item input
 
 **The following code shows the typescript and HTMl code for searching the recipes and restaurants. The input given is taken as place value and recipe value.**
 **The API Foursquare is used to find the restaurant with respect to the location using the URL of the API.**
