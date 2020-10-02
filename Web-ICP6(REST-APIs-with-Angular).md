@@ -40,6 +40,11 @@ When the user registers with the name mail id and feedback, we also see a welcom
 The search for recipes page is as shown and with search, we see the results.
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP6/Documentation/ICP6_SC2.png)
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP6/Documentation/ICP6_SC3.png)
+Below we see the restraunt's location in google maps
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP6/Documentation/ICP6_SC11.png)
+This is the link fort he donut recipe from the search list.
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP6/Documentation/ICP6_SC12.png)
+
 The contact us page shows the details of the site owner.
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP6/Documentation/ICP6_SC4.png)
 
