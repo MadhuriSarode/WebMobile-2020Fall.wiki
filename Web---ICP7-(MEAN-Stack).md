@@ -47,7 +47,7 @@ If we choose the edit functionality, we can edit any field. Here the title of th
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP7/Documentation/Screenshots/ICP7_SC11.png)
 The updated title is reflected in the final book details which are shown on the main page.
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP7/Documentation/Screenshots/ICP7_SC12.png)
-
+The book is now visible in the main list.
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP7/Documentation/Screenshots/ICP7_SC13.png)
 We can select a book and delete it
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP7/Documentation/Screenshots/ICP7_SC14.png)
