@@ -33,7 +33,10 @@ In this function, the user details are collected and with sign up button click, 
 ### Results shown in Application
 **Application Icon**
 We can see the application icon which has a Fall color tree image
-![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP8/Documentation/Mob_ICP8_SC15.png)
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP8/Documentation/Mob_ICP_SC15.png)
+
+***
+
 **Login Page**
 In the login page, if correct username and password is given, it is redirected to application's next activity.
 We see the user's name, toast message and current date time of the login.
@@ -41,21 +44,30 @@ We see the user's name, toast message and current date time of the login.
 If wrong set of user details are given, a message `no such user` is displayed.
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP8/Documentation/Mob_ICP8_SC6.png)
 
+***
+
 **Logout function**
 If logout button is clicked, the user is logged out and directed to home login screen.
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP8/Documentation/Mob_ICP8_SC11.png)
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP8/Documentation/Mob_ICP8_SC13.png)
+
+***
+
 **Sign Up screen**
 The sign up button takes the user them to the new screen to provide details, and this in turn is redirected to welcome activity page where already present users are taken to. 
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP8/Documentation/Mob_ICP8_SC4.png)
 We see the screen displaying the new user's name dynamically.
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP8/Documentation/Mob_ICP8_SC7.png)
 
+***
+
 **Wrong Login attempts**
 If the user provides wrong account details and tries to login for 3 consecutive times, the login button is disabled.
 The number of attempts available is decremented at each try, as shown below. 
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP8/Documentation/Mob_ICP8_SC12.png)
 
+***
+
 **Mail message icon**
 
-![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP8/Documentation/Mob_ICP8_SC13.png)
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP8/Documentation/Mob_ICP8_SC9.png)
