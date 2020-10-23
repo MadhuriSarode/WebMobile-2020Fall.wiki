@@ -20,10 +20,16 @@ Below we see the login function called on click of login button, it does the fol
 * A sign up function is triggered if user clicks sign up button directing him to signup page.
 
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP8/Documentation/Mob_ICP8_SC1.png)
+
+***
+
 **Welcome activity page**
 Here the logged in user is directed to, the user's name input is extracted from it's text field and displayed.
 The Logout button returns to the home page login screen.
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP8/Documentation/Mob_ICP8_SC2.png)
+
+***
+
 **Signup page**
 In this function, the user details are collected and with sign up button click, user is logged in. The user's name is carried to welcome activity page to display there(dynamic) along with the logged in date time.
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP8/Documentation/Mob_ICP8_SC3.png)
@@ -69,5 +75,5 @@ The number of attempts available is decremented at each try, as shown below.
 ***
 
 **Mail message icon**
-
+Once the mail floating icon is clicked, it displays a message showing the mail address.
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP8/Documentation/Mob_ICP8_SC9.png)
