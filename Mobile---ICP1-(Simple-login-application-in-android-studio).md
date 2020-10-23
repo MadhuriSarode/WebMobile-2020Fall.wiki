@@ -8,6 +8,7 @@
 
 ***
 # Task : Simple Login: Create a basic login application
+Here a simple login application is created, where once the user is logged in, they will be able to see a fall tree along with their name and logged in current date and time.
 
 ### Source code functionality:
 **Main activity**
@@ -26,14 +27,28 @@ The Logout button returns to the home page login screen.
 **Signup page**
 In this function, the user details are collected and with sign up button click, user is logged in. The user's name is carried to welcome activity page to display there(dynamic) along with the logged in date time.
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP8/Documentation/Mob_ICP8_SC3.png)
-![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP8/Documentation/Mob_ICP8_SC4.png)
+
+***
+
+### Results shown in Application
+We can see the application icon which has a Fall color tree image
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP8/Documentation/Mob_ICP8_SC15.png)
+In the login page, if correct username and password is given, it is redirected to application's next activity.
+We see the user's name, toast message and current date time of the login.
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP8/Documentation/Mob_ICP8_SC8.png)
+
+
+
+
+ 
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP8/Documentation/Mob_ICP8_SC5.png)
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP8/Documentation/Mob_ICP8_SC6.png)
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP8/Documentation/Mob_ICP8_SC7.png)
-![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP8/Documentation/Mob_ICP8_SC8.png)
+
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP8/Documentation/Mob_ICP8_SC9.png)
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP8/Documentation/Mob_ICP8_SC10.png)
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP8/Documentation/Mob_ICP8_SC11.png)
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP8/Documentation/Mob_ICP8_SC12.png)
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP8/Documentation/Mob_ICP8_SC13.png)
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP8/Documentation/Mob_ICP8_SC14.png)
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP8/Documentation/Mob_ICP8_SC4.png)
