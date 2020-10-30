@@ -28,9 +28,8 @@ Here a simple food ordering application is created, where once the customer is l
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP9/Documentation/Mob_ICP9_SC14.png)
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP9/Documentation/Mob_ICP9_SC15.png)
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP9/Documentation/Mob_ICP9_SC16.png)
-![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP9/Documentation/Mob_ICP9_SC17.png)
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP9/Documentation/Mob_ICP9_SC18.png)
-![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP9/Documentation/Mob_ICP9_SC19.png)
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP9/Documentation/Mob_ICP9_SC20.png)
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP9/Documentation/Mob_ICP9_SC21.png)
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP9/Documentation/Mob_ICP9_SC22.png)
 
