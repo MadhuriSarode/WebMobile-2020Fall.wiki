@@ -23,6 +23,7 @@ Below code the new intent created to follow the URI of an earthquake selected by
 ### TODO 5
 Internet permissions are added so that the application can make network calls.
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP10/Documentation/Mobile_ICP3_SC14.png)
+
 JSON response from USGC
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP10/Documentation/Mobile_ICP3_SC10.png)
 
