@@ -27,7 +27,7 @@ Internet permissions are added so that the application can make network calls.
 JSON response from USGS
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP10/Documentation/Mobile_ICP3_SC10.png)
 
-### ArrayAdapter and ListView used to show the location list 
+### Extra ArrayAdapter and ListView used to show the location list (New screen)
 Here a new array adapter is created holding the location list details. And the array adapter is assigned to listview object of the screen
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP10/Documentation/Mobile_ICP3_SC15.png)
 
