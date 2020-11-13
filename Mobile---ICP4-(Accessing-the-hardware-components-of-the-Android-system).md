@@ -36,30 +36,28 @@ In this application, many activities are created which uses android hardware com
  ## _Video recorder Activity_
 This is a new feature added which records video on the device and plays that video once the user clicks the button.
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP11/Documentation/Mobile_ICP4_SC8.png)
-
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP11/Documentation/Mobile_ICP4_SC9.png)
 ***
 
 # Application UI
 ## Camera activity
-![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP11/Documentation/Mobile_ICP4_SC9.png)
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP11/Documentation/Mobile_ICP4_SC10.png)
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP11/Documentation/Mobile_ICP4_SC11.png)
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP11/Documentation/Mobile_ICP4_SC12.png)
-
-## Audio recording
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP11/Documentation/Mobile_ICP4_SC13.png)
+## Audio recording
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP11/Documentation/Mobile_ICP4_SC14.png)
-## Storage activity
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP11/Documentation/Mobile_ICP4_SC15.png)
+## Storage activity
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP11/Documentation/Mobile_ICP4_SC16.png)
-## Video recording
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP11/Documentation/Mobile_ICP4_SC17.png)
+## Video recording
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP11/Documentation/Mobile_ICP4_SC18.png)
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP11/Documentation/Mobile_ICP4_SC19.png)
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP11/Documentation/Mobile_ICP4_SC20.png)
-## Current Location
-![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP11/Documentation/Mobile_ICP4_SC21.png)
 
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP11/Documentation/Mobile_ICP4_SC21.png)
+## Current Location
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP11/Documentation/Mobile_ICP4_SC23.png)
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP11/Documentation/Mobile_ICP4_SC24.png)
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP11/Documentation/Mobile_ICP4_SC25.png)
