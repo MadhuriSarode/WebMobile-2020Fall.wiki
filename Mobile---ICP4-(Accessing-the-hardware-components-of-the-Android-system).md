@@ -24,6 +24,7 @@ Here a simple login application is created, where once the user is logged in, th
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP11/Documentation/Mobile_ICP4_SC7.png)
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP11/Documentation/Mobile_ICP4_SC8.png)
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP11/Documentation/Mobile_ICP4_SC9.png)
+
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP11/Documentation/Mobile_ICP4_SC10.png)
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP11/Documentation/Mobile_ICP4_SC11.png)
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP11/Documentation/Mobile_ICP4_SC12.png)
