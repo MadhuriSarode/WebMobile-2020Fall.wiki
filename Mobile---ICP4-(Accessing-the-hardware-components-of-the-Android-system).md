@@ -14,10 +14,14 @@ In this application, many activities are created which uses android hardware com
 ### Source code functionality:
 **Main activity**
 
+## Location Activity
+We get the last fetched location from the device. We pass the co-ordinates of the current location to the emulator using geo fix from telnet.
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP11/Documentation/Mobile_ICP4_SC22.png)
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP11/Documentation/Mobile_ICP4_SC1.png)
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP11/Documentation/Mobile_ICP4_SC2.png)
 
+## Camera Activity
+To access the devices camera, the user provides permissions to the device, and once the image is captures, it is saved in image view in the camera page.
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP11/Documentation/Mobile_ICP4_SC3.png)
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP11/Documentation/Mobile_ICP4_SC4.png)
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP11/Documentation/Mobile_ICP4_SC5.png)
