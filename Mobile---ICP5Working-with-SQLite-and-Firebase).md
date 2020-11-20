@@ -47,13 +47,13 @@ In this application, many activities are created which uses android hardware com
 ***
 
 
-### Employee functionality
+## Employee functionality
 ## Employee Save functionality
 **The employee's details are input and can be saved using the save button**
 
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP12/Documentation/SQLite-new/ICP12_SC_SQ10.png)
 
-## Employee Save functionality
+## Employee Search functionality
 **The employees can be searched with their first name and displayed in the results window.**
 
 
@@ -70,7 +70,8 @@ In this application, many activities are created which uses android hardware com
 
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP12/Documentation/SQLite-new/ICP12_SC_SQ13.png)
 
-##Delete functionality
+## Delete functionality
+
 **The user entered can be selected and deleted. Later once it is searched we can no longer find that employee.**
 
 
