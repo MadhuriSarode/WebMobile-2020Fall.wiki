@@ -16,12 +16,19 @@ In this application, many activities are created which uses android hardware com
 **Here once the employee's name is available, it is searched and new details are updated which is given from the user.** 
 
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP12/Documentation/SQLite-new/ICP12_SC_SQ0.png)
-![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP12/Documentation/SQLite-new/ICP12_SC_SQ1.png)
+
 ## Delete employee
-The employee's name input is collected and searched in the database to delete it
-![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP12/Documentation/SQLite-new/ICP12_SC_SQ2.png)
+The employee's name input is collected and searched in the database to delete it.
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP12/Documentation/SQLite-new/ICP12_SC_SQ1.png)
+
 ## Delete employer
-The employer's name input is collected and searched in the database to delete it
+The employer's name input is collected and searched in the database to delete it.
+
+
+![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP12/Documentation/SQLite-new/ICP12_SC_SQ2.png)
+
+## The employer update
+**Here once the employee's name is available, it is searched and new details are updated which is given from the user.** 
 
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP12/Documentation/SQLite-new/ICP12_SC_SQ3.png)
 
