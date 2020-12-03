@@ -31,5 +31,6 @@ When the speaker asks this, the user responds and the application records the us
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP13/Documentation/ICP13_SC5.png)
 ## What time is it
 **The speaker reports current time for the user's query**
-
+## Thank you medical assistant
+**The speaker says thank you too**
 ![](https://github.com/MadhuriSarode/WebMobile-2020Fall/blob/master/ICP13/Documentation/ICP13_SC6.png)
